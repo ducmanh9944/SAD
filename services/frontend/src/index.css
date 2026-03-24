@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800;
+}
+
+.app-shell {
+  background:
+    radial-gradient(circle at 10% 15%, rgba(22, 160, 133, 0.16), transparent 34%),
+    radial-gradient(circle at 80% 12%, rgba(249, 115, 22, 0.12), transparent 30%);
+}

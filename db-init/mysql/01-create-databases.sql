@@ -1,0 +1,5 @@
+CREATE DATABASE IF NOT EXISTS staff_db;
+CREATE DATABASE IF NOT EXISTS customer_db;
+GRANT ALL PRIVILEGES ON staff_db.* TO 'admin'@'%';
+GRANT ALL PRIVILEGES ON customer_db.* TO 'admin'@'%';
+FLUSH PRIVILEGES;
